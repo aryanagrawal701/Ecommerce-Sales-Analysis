@@ -1,5 +1,4 @@
-# <img width="1327" height="741" alt="Screenshot 2026-07-10 183020" src="https://github.com/user-attachments/assets/a9b0491e-44c4-4478-ae49-5c5fdb21b764" />
-E-Commerce Sales Dashboard
+# E-Commerce Sales Dashboard
 
 ## About My Project
 Hi! I built this project to analyze sales data for an e-commerce platform called Banamart. I took a raw, messy dataset of over 10,000 sales records and cleaned it up using Python. Then, I used Power BI to create an interactive dashboard that makes it easy to understand sales trends and customer behavior. 
@@ -20,8 +19,6 @@ Hi! I built this project to analyze sales data for an e-commerce platform called
    * I also added a Slicer (filter) so anyone can easily filter the data by product category.
 
 ## Dashboard Preview<img width="1327" height="741" alt="Screenshot 2026-07-10 183020" src="https://github.com/user-attachments/assets/282fe360-b837-4f75-ae2c-c5db0c46e5df" />
-
-*(Yahan apna dashboard ka photo add karna hai)*
 
 ## How to Check it Out
 If you want to interact with the dashboard, just download the `Banamart_Sales_Dashboard.pbix` file and open it in Power BI Desktop.
